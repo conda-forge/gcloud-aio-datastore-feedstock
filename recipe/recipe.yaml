@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gcloud-aio-datastore
-  version: "9.3.0"
+  version: "9.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/gcloud_aio_datastore-${{ version }}.tar.gz
-  sha256: 3406233b67016045371e237fc67f13f5f7ff7a685c13e048c3f309544fa102c7
+  sha256: e8f030aa8e0d08a38ceb61c553616945903f048629f6a56677b8fb8d34afa66f
 
 build:
   number: 0
